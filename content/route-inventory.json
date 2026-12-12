@@ -1,0 +1,170 @@
+{
+  "pages": [
+    {
+      "path": "/",
+      "source": "src/app/page.tsx"
+    },
+    {
+      "path": "/contact",
+      "source": "src/app/contact/page.tsx"
+    },
+    {
+      "path": "/guide",
+      "source": "src/app/guide/page.tsx"
+    },
+    {
+      "path": "/leaderboard",
+      "source": "src/app/leaderboard/page.tsx"
+    },
+    {
+      "path": "/login",
+      "source": "src/app/login/page.tsx"
+    },
+    {
+      "path": "/pomodoro",
+      "source": "src/app/pomodoro/page.tsx"
+    },
+    {
+      "path": "/privacy",
+      "source": "src/app/privacy/page.tsx"
+    },
+    {
+      "path": "/register",
+      "source": "src/app/register/page.tsx"
+    },
+    {
+      "path": "/settings",
+      "source": "src/app/settings/page.tsx"
+    },
+    {
+      "path": "/sponsor",
+      "source": "src/app/sponsor/page.tsx"
+    },
+    {
+      "path": "/stats",
+      "source": "src/app/stats/page.tsx"
+    },
+    {
+      "path": "/terms",
+      "source": "src/app/terms/page.tsx"
+    }
+  ],
+  "apis": [
+    {
+      "path": "/api/account",
+      "source": "src/app/api/account/route.ts",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/auth/[...nextauth]",
+      "source": "src/app/api/auth/[...nextauth]/route.ts",
+      "methods": [
+        "GET",
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/history",
+      "source": "src/app/api/history/route.ts",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/leaderboard",
+      "source": "src/app/api/leaderboard/route.ts",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/media",
+      "source": "src/app/api/media/route.ts",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/media/[id]",
+      "source": "src/app/api/media/[id]/route.ts",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/register",
+      "source": "src/app/api/register/route.ts",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/runs",
+      "source": "src/app/api/runs/route.ts",
+      "methods": [
+        "GET",
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/sessions",
+      "source": "src/app/api/sessions/route.ts",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/sponsors",
+      "source": "src/app/api/sponsors/route.ts",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/sponsors/[id]/logo",
+      "source": "src/app/api/sponsors/[id]/logo/route.ts",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/sponsors/checkout",
+      "source": "src/app/api/sponsors/checkout/route.ts",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/sponsors/status",
+      "source": "src/app/api/sponsors/status/route.ts",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/visitors",
+      "source": "src/app/api/visitors/route.ts",
+      "methods": [
+        "GET",
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/webhooks/dodo",
+      "source": "src/app/api/webhooks/dodo/route.ts",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/workspace",
+      "source": "src/app/api/workspace/route.ts",
+      "methods": [
+        "GET",
+        "POST"
+      ]
+    }
+  ]
+}

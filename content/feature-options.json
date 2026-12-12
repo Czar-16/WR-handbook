@@ -1,0 +1,1859 @@
+{
+  "settings": [
+    "version",
+    "view",
+    "viewThemes",
+    "clock",
+    "technique",
+    "timerDisplay",
+    "timerAnimation",
+    "timerAccentColor",
+    "timerButtonColor",
+    "clockAnimation",
+    "progressAnimation",
+    "repeat",
+    "showProgress",
+    "showStreak",
+    "celebrations",
+    "tally",
+    "alert",
+    "alertVolume",
+    "uiSounds",
+    "uiSoundVolume",
+    "wakeLock",
+    "pipTask",
+    "pipOpacity",
+    "quote",
+    "ambientClock",
+    "animation",
+    "backgroundBlur",
+    "backgroundDim",
+    "backgroundUrl",
+    "viewMedia",
+    "music",
+    "durations",
+    "longEvery",
+    "autoFocus",
+    "autoBreak",
+    "chime",
+    "notifications",
+    "focusLock",
+    "dailyGoal",
+    "timezone",
+    "theme",
+    "appearance",
+    "master",
+    "muted",
+    "playFocus",
+    "playBreak",
+    "channels",
+    "soundOverrides"
+  ],
+  "choices": [
+    {
+      "name": "Clock fonts",
+      "items": [
+        "Bold (bold)",
+        "Light (light)",
+        "Soft (soft)",
+        "Bubble (bubble)",
+        "Minimal Light (minimal-light)",
+        "Minimal (minimal)",
+        "Serif (serif)",
+        "Condensed Serif (condensed-serif)",
+        "Sporty (sporty)",
+        "Heavy Wide (heavy-wide)",
+        "Digital (digital)",
+        "Handwritten (handwritten)."
+      ]
+    },
+    {
+      "name": "Timer displays",
+      "items": [
+        "Default (default)",
+        "Flip Clock (flip)",
+        "Progress Bar (bar)",
+        "Gauge (gauge)",
+        "Dot Matrix (matrix)",
+        "Pie (pie)."
+      ]
+    },
+    {
+      "name": "Techniques",
+      "items": [
+        "Pomodoro (pomodoro)",
+        "Countdown (countdown)",
+        "Stopwatch (stopwatch)",
+        "Animedoro (animedoro)",
+        "52 / 17 (5217)",
+        "Task estimate (task)."
+      ]
+    },
+    {
+      "name": "Flip palettes",
+      "items": [
+        "midnight",
+        "teal",
+        "coral",
+        "slate",
+        "sand",
+        "forest",
+        "rose",
+        "ocean."
+      ]
+    },
+    {
+      "name": "Tallies",
+      "items": [
+        "dots",
+        "stars",
+        "leaves",
+        "flames",
+        "hearts",
+        "moons",
+        "flowers",
+        "mountains",
+        "growing-tree",
+        "blooming-flower",
+        "rising-sun."
+      ]
+    },
+    {
+      "name": "Alert sounds",
+      "items": [
+        "bell",
+        "bowl",
+        "chimes",
+        "droplet",
+        "piano",
+        "marimba",
+        "gong",
+        "sparkle",
+        "pulse",
+        "harp",
+        "soft-digital",
+        "silence."
+      ]
+    }
+  ],
+  "environments": [
+    {
+      "id": "gradient-01",
+      "name": "Midnight",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-02",
+      "name": "Sea glass",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-03",
+      "name": "Coral dusk",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-04",
+      "name": "Fog",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-05",
+      "name": "Deep tide",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-06",
+      "name": "Olive shade",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-07",
+      "name": "Warm sand",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-08",
+      "name": "Blue hour",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-09",
+      "name": "Rosewater",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-10",
+      "name": "Slate",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-11",
+      "name": "Juniper",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-12",
+      "name": "Peach haze",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-13",
+      "name": "Copper",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-14",
+      "name": "Ink",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-15",
+      "name": "Moonstone",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-16",
+      "name": "Sage",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-17",
+      "name": "Terracotta",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-18",
+      "name": "Glacier",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-19",
+      "name": "Honey",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-20",
+      "name": "Cloud",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-21",
+      "name": "Moss",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-22",
+      "name": "Blush",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-23",
+      "name": "Storm",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "gradient-24",
+      "name": "Ivory",
+      "category": "Gradients & Colors",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "abstract-01",
+      "name": "Silk waves",
+      "category": "Abstract",
+      "asset": "asset"
+    },
+    {
+      "id": "abstract-02",
+      "name": "Paper folds",
+      "category": "Abstract",
+      "asset": "asset"
+    },
+    {
+      "id": "abstract-03",
+      "name": "Soft geometry",
+      "category": "Abstract",
+      "asset": "asset"
+    },
+    {
+      "id": "abstract-04",
+      "name": "Orbital light",
+      "category": "Abstract",
+      "asset": "asset"
+    },
+    {
+      "id": "abstract-05",
+      "name": "Contour lines",
+      "category": "Abstract",
+      "asset": "asset"
+    },
+    {
+      "id": "abstract-06",
+      "name": "Prismatic glass",
+      "category": "Abstract",
+      "asset": "asset"
+    },
+    {
+      "id": "abstract-07",
+      "name": "Liquid metal",
+      "category": "Abstract",
+      "asset": "asset"
+    },
+    {
+      "id": "abstract-08",
+      "name": "Woven light",
+      "category": "Abstract",
+      "asset": "asset"
+    },
+    {
+      "id": "abstract-09",
+      "name": "Sand ribbons",
+      "category": "Abstract",
+      "asset": "asset"
+    },
+    {
+      "id": "abstract-10",
+      "name": "Quiet circles",
+      "category": "Abstract",
+      "asset": "asset"
+    },
+    {
+      "id": "abstract-11",
+      "name": "Color field",
+      "category": "Abstract",
+      "asset": "asset"
+    },
+    {
+      "id": "abstract-12",
+      "name": "Aurora veil",
+      "category": "Abstract",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-01",
+      "name": "Alpine stillness",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-02",
+      "name": "Desert moon",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-03",
+      "name": "Rolling hills",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-04",
+      "name": "Highland mist",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-05",
+      "name": "Coastal dusk",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-06",
+      "name": "Snow peaks",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-07",
+      "name": "Lavender valley",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-08",
+      "name": "Island dawn",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-09",
+      "name": "Canyon light",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-10",
+      "name": "Northern lights",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-11",
+      "name": "Tuscan evening",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-12",
+      "name": "Volcanic horizon",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-13",
+      "name": "Lake reflections",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-14",
+      "name": "Golden meadow",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-15",
+      "name": "Ocean cliffs",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-16",
+      "name": "Winter road",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-17",
+      "name": "Autumn valley",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-18",
+      "name": "Starry ridge",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-19",
+      "name": "Rice terraces",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-20",
+      "name": "Salt flats",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-21",
+      "name": "Moonlit bay",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-22",
+      "name": "Red dunes",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-23",
+      "name": "Cloud sea",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "scenic-24",
+      "name": "Sunset plateau",
+      "category": "Scenic",
+      "asset": "asset"
+    },
+    {
+      "id": "nature-01",
+      "name": "Fern sanctuary",
+      "category": "Nature",
+      "asset": "asset"
+    },
+    {
+      "id": "nature-02",
+      "name": "Bamboo grove",
+      "category": "Nature",
+      "asset": "asset"
+    },
+    {
+      "id": "nature-03",
+      "name": "Mossy stream",
+      "category": "Nature",
+      "asset": "asset"
+    },
+    {
+      "id": "nature-04",
+      "name": "Wildflower field",
+      "category": "Nature",
+      "asset": "asset"
+    },
+    {
+      "id": "nature-05",
+      "name": "Ancient redwoods",
+      "category": "Nature",
+      "asset": "asset"
+    },
+    {
+      "id": "nature-06",
+      "name": "Rainforest mist",
+      "category": "Nature",
+      "asset": "asset"
+    },
+    {
+      "id": "nature-07",
+      "name": "Autumn woodland",
+      "category": "Nature",
+      "asset": "asset"
+    },
+    {
+      "id": "urban-01",
+      "name": "Tokyo after rain",
+      "category": "Urban",
+      "asset": "asset"
+    },
+    {
+      "id": "urban-02",
+      "name": "Manhattan blue hour",
+      "category": "Urban",
+      "asset": "asset"
+    },
+    {
+      "id": "urban-03",
+      "name": "Paris rooftops",
+      "category": "Urban",
+      "asset": "asset"
+    },
+    {
+      "id": "urban-04",
+      "name": "Seoul night",
+      "category": "Urban",
+      "asset": "asset"
+    },
+    {
+      "id": "urban-05",
+      "name": "Canal reflections",
+      "category": "Urban",
+      "asset": "asset"
+    },
+    {
+      "id": "urban-06",
+      "name": "Quiet tram",
+      "category": "Urban",
+      "asset": "asset"
+    },
+    {
+      "id": "urban-07",
+      "name": "Neon alley",
+      "category": "Urban",
+      "asset": "asset"
+    },
+    {
+      "id": "interior-01",
+      "name": "Window seat",
+      "category": "Interior",
+      "asset": "asset"
+    },
+    {
+      "id": "interior-02",
+      "name": "Quiet library",
+      "category": "Interior",
+      "asset": "asset"
+    },
+    {
+      "id": "interior-03",
+      "name": "Artist loft",
+      "category": "Interior",
+      "asset": "asset"
+    },
+    {
+      "id": "interior-04",
+      "name": "Moonlit study",
+      "category": "Interior",
+      "asset": "asset"
+    },
+    {
+      "id": "interior-05",
+      "name": "Greenhouse",
+      "category": "Interior",
+      "asset": "asset"
+    },
+    {
+      "id": "interior-06",
+      "name": "Cozy café",
+      "category": "Interior",
+      "asset": "asset"
+    },
+    {
+      "id": "interior-07",
+      "name": "Reading nook",
+      "category": "Interior",
+      "asset": "asset"
+    },
+    {
+      "id": "interior-08",
+      "name": "Tea room",
+      "category": "Interior",
+      "asset": "asset"
+    },
+    {
+      "id": "interior-09",
+      "name": "Attic desk",
+      "category": "Interior",
+      "asset": "asset"
+    },
+    {
+      "id": "interior-10",
+      "name": "Ocean studio",
+      "category": "Interior",
+      "asset": "asset"
+    },
+    {
+      "id": "interior-11",
+      "name": "Warm kitchen",
+      "category": "Interior",
+      "asset": "asset"
+    },
+    {
+      "id": "interior-12",
+      "name": "Night office",
+      "category": "Interior",
+      "asset": "asset"
+    },
+    {
+      "id": "interior-13",
+      "name": "Mountain lodge",
+      "category": "Interior",
+      "asset": "asset"
+    },
+    {
+      "id": "interior-14",
+      "name": "Vinyl room",
+      "category": "Interior",
+      "asset": "asset"
+    },
+    {
+      "id": "interior-15",
+      "name": "Minimal atelier",
+      "category": "Interior",
+      "asset": "asset"
+    },
+    {
+      "id": "animated-01",
+      "name": "Lava glow",
+      "category": "Animated",
+      "asset": "asset"
+    },
+    {
+      "id": "animated-02",
+      "name": "Flowing color",
+      "category": "Animated",
+      "asset": "asset"
+    },
+    {
+      "id": "animated-03",
+      "name": "Pastel lofi",
+      "category": "Animated",
+      "asset": "asset"
+    },
+    {
+      "id": "animated-04",
+      "name": "Cherry blossoms",
+      "category": "Animated",
+      "asset": "asset"
+    },
+    {
+      "id": "animated-05",
+      "name": "Rainy café",
+      "category": "Animated",
+      "asset": "asset"
+    },
+    {
+      "id": "animated-06",
+      "name": "Fireplace",
+      "category": "Animated",
+      "asset": "asset"
+    },
+    {
+      "id": "animated-07",
+      "name": "Snowy cabin",
+      "category": "Animated",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-gradient-01",
+      "name": "Midnight (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-02",
+      "name": "Sea glass (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-03",
+      "name": "Coral dusk (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-04",
+      "name": "Fog (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-05",
+      "name": "Deep tide (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-06",
+      "name": "Olive shade (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-07",
+      "name": "Warm sand (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-08",
+      "name": "Blue hour (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-09",
+      "name": "Rosewater (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-10",
+      "name": "Slate (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-11",
+      "name": "Juniper (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-12",
+      "name": "Peach haze (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-13",
+      "name": "Copper (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-14",
+      "name": "Ink (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-15",
+      "name": "Moonstone (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-16",
+      "name": "Sage (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-17",
+      "name": "Terracotta (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-18",
+      "name": "Glacier (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-19",
+      "name": "Honey (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-20",
+      "name": "Cloud (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-21",
+      "name": "Moss (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-22",
+      "name": "Blush (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-23",
+      "name": "Storm (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-gradient-24",
+      "name": "Ivory (Classic)",
+      "category": "Classic",
+      "asset": "CSS gradient"
+    },
+    {
+      "id": "classic-abstract-01",
+      "name": "Silk waves (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-abstract-02",
+      "name": "Paper folds (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-abstract-03",
+      "name": "Soft geometry (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-abstract-04",
+      "name": "Orbital light (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-abstract-05",
+      "name": "Contour lines (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-abstract-06",
+      "name": "Prismatic glass (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-abstract-07",
+      "name": "Liquid metal (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-abstract-08",
+      "name": "Woven light (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-abstract-09",
+      "name": "Sand ribbons (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-abstract-10",
+      "name": "Quiet circles (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-abstract-11",
+      "name": "Color field (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-abstract-12",
+      "name": "Aurora veil (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-01",
+      "name": "Alpine stillness (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-02",
+      "name": "Desert moon (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-03",
+      "name": "Rolling hills (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-04",
+      "name": "Highland mist (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-05",
+      "name": "Coastal dusk (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-06",
+      "name": "Snow peaks (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-07",
+      "name": "Lavender valley (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-08",
+      "name": "Island dawn (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-09",
+      "name": "Canyon light (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-10",
+      "name": "Northern lights (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-11",
+      "name": "Tuscan evening (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-12",
+      "name": "Volcanic horizon (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-13",
+      "name": "Lake reflections (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-14",
+      "name": "Golden meadow (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-15",
+      "name": "Ocean cliffs (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-16",
+      "name": "Winter road (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-17",
+      "name": "Autumn valley (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-18",
+      "name": "Starry ridge (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-19",
+      "name": "Rice terraces (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-20",
+      "name": "Salt flats (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-21",
+      "name": "Moonlit bay (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-22",
+      "name": "Red dunes (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-23",
+      "name": "Cloud sea (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-scenic-24",
+      "name": "Sunset plateau (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-nature-01",
+      "name": "Fern sanctuary (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-nature-02",
+      "name": "Bamboo grove (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-nature-03",
+      "name": "Mossy stream (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-nature-04",
+      "name": "Wildflower field (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-nature-05",
+      "name": "Ancient redwoods (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-nature-06",
+      "name": "Rainforest mist (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-nature-07",
+      "name": "Autumn woodland (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-urban-01",
+      "name": "Tokyo after rain (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-urban-02",
+      "name": "Manhattan blue hour (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-urban-03",
+      "name": "Paris rooftops (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-urban-04",
+      "name": "Seoul night (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-urban-05",
+      "name": "Canal reflections (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-urban-06",
+      "name": "Quiet tram (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-urban-07",
+      "name": "Neon alley (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-interior-01",
+      "name": "Window seat (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-interior-02",
+      "name": "Quiet library (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-interior-03",
+      "name": "Artist loft (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-interior-04",
+      "name": "Moonlit study (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-interior-05",
+      "name": "Greenhouse (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-interior-06",
+      "name": "Cozy café (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-interior-07",
+      "name": "Reading nook (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-interior-08",
+      "name": "Tea room (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-interior-09",
+      "name": "Attic desk (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-interior-10",
+      "name": "Ocean studio (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-interior-11",
+      "name": "Warm kitchen (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-interior-12",
+      "name": "Night office (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-interior-13",
+      "name": "Mountain lodge (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-interior-14",
+      "name": "Vinyl room (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-interior-15",
+      "name": "Minimal atelier (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-animated-01",
+      "name": "Lava glow (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-animated-02",
+      "name": "Flowing color (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-animated-03",
+      "name": "Pastel lofi (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-animated-04",
+      "name": "Cherry blossoms (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-animated-05",
+      "name": "Rainy café (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-animated-06",
+      "name": "Fireplace (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    },
+    {
+      "id": "classic-animated-07",
+      "name": "Snowy cabin (Classic)",
+      "category": "Classic",
+      "asset": "asset"
+    }
+  ],
+  "sounds": [
+    {
+      "id": "rain",
+      "name": "Rain",
+      "category": "Weather",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "thunder",
+      "name": "Thunder",
+      "category": "Weather",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "cafe",
+      "name": "Café chatter",
+      "category": "Places",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "fireplace",
+      "name": "Fireplace",
+      "category": "Places",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "forest",
+      "name": "Forest",
+      "category": "Nature",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "birds",
+      "name": "Birdsong",
+      "category": "Nature",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean waves",
+      "category": "Water",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "river",
+      "name": "River",
+      "category": "Water",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "wind",
+      "name": "Wind",
+      "category": "Weather",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "keyboard",
+      "name": "Keyboard Typing",
+      "category": "Places",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "white",
+      "name": "White noise",
+      "category": "Noise",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "pink",
+      "name": "Pink noise",
+      "category": "Noise",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "brown",
+      "name": "Brown noise",
+      "category": "Noise",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "heavy-rain",
+      "name": "Heavy rain",
+      "category": "Weather",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "window-rain",
+      "name": "Rain on glass",
+      "category": "Weather",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "roof-rain",
+      "name": "Rain on a roof",
+      "category": "Weather",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "blizzard",
+      "name": "Blizzard",
+      "category": "Weather",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "breeze",
+      "name": "Gentle breeze",
+      "category": "Weather",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "stream",
+      "name": "Mountain stream",
+      "category": "Water",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "waterfall",
+      "name": "Waterfall",
+      "category": "Water",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "underwater",
+      "name": "Underwater",
+      "category": "Water",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "lake",
+      "name": "Lakeshore",
+      "category": "Water",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "drips",
+      "name": "Water droplets",
+      "category": "Water",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "leaves",
+      "name": "Rustling leaves",
+      "category": "Nature",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "crickets",
+      "name": "Night crickets",
+      "category": "Nature",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "cicadas",
+      "name": "Summer cicadas",
+      "category": "Nature",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "jungle",
+      "name": "Jungle canopy",
+      "category": "Nature",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "meadow",
+      "name": "Open meadow",
+      "category": "Nature",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "train",
+      "name": "Inside Old Train",
+      "category": "Places",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "airplane",
+      "name": "Airplane cabin",
+      "category": "Places",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "library",
+      "name": "Library hush",
+      "category": "Places",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "city",
+      "name": "Distant city",
+      "category": "Places",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "fan",
+      "name": "Desk fan",
+      "category": "Places",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ac",
+      "name": "Air conditioner",
+      "category": "Places",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "dryer",
+      "name": "Tumble dryer",
+      "category": "Places",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "vinyl",
+      "name": "Vinyl texture",
+      "category": "Places",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "space",
+      "name": "Space hum",
+      "category": "Places",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "boat",
+      "name": "Boat cabin",
+      "category": "Places",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "green",
+      "name": "Green noise",
+      "category": "Noise",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "blue",
+      "name": "Blue texture",
+      "category": "Noise",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "violet",
+      "name": "Violet texture",
+      "category": "Noise",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "heartbeat",
+      "name": "Soft heartbeat",
+      "category": "Noise",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "breathing",
+      "name": "Breathing rhythm",
+      "category": "Noise",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-rain",
+      "name": "Rain",
+      "category": "Weather",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-ocean",
+      "name": "Ocean",
+      "category": "Water",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-bustling-cafe",
+      "name": "Bustling Café",
+      "category": "Places",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-airplane-cabin",
+      "name": "Airplane Cabin (Alternate)",
+      "category": "Places",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-exam-hall",
+      "name": "Exam Hall",
+      "category": "Places",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-commuter-train",
+      "name": "Commuter Train",
+      "category": "Places",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-japanese-library",
+      "name": "Japanese Library",
+      "category": "Places",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-nyc-morning",
+      "name": "NYC Morning",
+      "category": "Places",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-light-rain",
+      "name": "Gentle Rain",
+      "category": "Weather",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-heavy-rain",
+      "name": "Heavy Rain (Deep)",
+      "category": "Weather",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-thunderstorm",
+      "name": "Thunderstorm",
+      "category": "Weather",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-fireplace",
+      "name": "Fireplace (Warm)",
+      "category": "Places",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-campfire",
+      "name": "Campfire",
+      "category": "Nature",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-office",
+      "name": "Office",
+      "category": "Places",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-wind",
+      "name": "Wind (Window)",
+      "category": "Weather",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-white-noise",
+      "name": "White Noise (Studio)",
+      "category": "Noise",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-pink-noise",
+      "name": "Pink Noise (Studio)",
+      "category": "Noise",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-brown-noise",
+      "name": "Brown Noise (Studio)",
+      "category": "Noise",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-binaural-gamma",
+      "name": "Binaural: Gamma",
+      "category": "Binaural",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-binaural-beta",
+      "name": "Binaural: Beta",
+      "category": "Binaural",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-binaural-alpha",
+      "name": "Binaural: Alpha",
+      "category": "Binaural",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-binaural-theta",
+      "name": "Binaural: Theta",
+      "category": "Binaural",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-binaural-delta",
+      "name": "Binaural: Delta",
+      "category": "Binaural",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-street-cafe",
+      "name": "Street Café",
+      "category": "Places",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-countryside-morning",
+      "name": "Countryside Morning",
+      "category": "Nature",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-deep-sea",
+      "name": "Deep Sea",
+      "category": "Water",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-air-conditioner",
+      "name": "Air Conditioner",
+      "category": "Places",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-room-fan",
+      "name": "Room Fan",
+      "category": "Places",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-summer-night",
+      "name": "Summer Night",
+      "category": "Nature",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-central-park",
+      "name": "Central Park",
+      "category": "Nature",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-airport-terminal",
+      "name": "Airport Terminal",
+      "category": "Places",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-underwater",
+      "name": "Underwater (Deep)",
+      "category": "Water",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-birds-woods",
+      "name": "Birds in the Woods",
+      "category": "Nature",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-waterfall",
+      "name": "Waterfall (River)",
+      "category": "Water",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-rain-tent",
+      "name": "Rain on Tent",
+      "category": "Weather",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-laptop-keyboard",
+      "name": "Laptop Keyboard",
+      "category": "Places",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-whales",
+      "name": "Whales",
+      "category": "Water",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-home-kitchen",
+      "name": "Home Kitchen",
+      "category": "Places",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-bowling-alley",
+      "name": "Bowling Alley",
+      "category": "Places",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-record-player-static",
+      "name": "Record Player Static",
+      "category": "Noise",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-outer-space-rumble",
+      "name": "Outer Space Rumble",
+      "category": "Noise",
+      "source": "Original synthesized texture"
+    },
+    {
+      "id": "ref-clock-ticking",
+      "name": "Clock Ticking",
+      "category": "Places",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-cat-purr",
+      "name": "Cat Purr",
+      "category": "Nature",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-summer-rain",
+      "name": "Summer Rain",
+      "category": "Weather",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-ambient-rain",
+      "name": "Ambient Rain",
+      "category": "Weather",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-rain-grass",
+      "name": "Rain on Grass",
+      "category": "Weather",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-rain-forest-birds",
+      "name": "Rain in Forest with Birds",
+      "category": "Nature",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-forest-birds-river",
+      "name": "Forest Birds & River",
+      "category": "Nature",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-peaceful-piano",
+      "name": "Peaceful Piano",
+      "category": "Instruments",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-guitar-theme",
+      "name": "Guitar Theme",
+      "category": "Instruments",
+      "source": "CC0 recording; see CREDITS.md"
+    },
+    {
+      "id": "ref-forest-flute",
+      "name": "Forest Flute",
+      "category": "Instruments",
+      "source": "CC0 recording; see CREDITS.md"
+    }
+  ]
+}
