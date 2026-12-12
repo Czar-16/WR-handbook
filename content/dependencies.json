@@ -1,0 +1,236 @@
+[
+  {
+    "name": "@auth/prisma-adapter",
+    "declared": "2.11.3",
+    "locked": "2.11.3",
+    "scope": "Runtime"
+  },
+  {
+    "name": "@dnd-kit/core",
+    "declared": "6.3.1",
+    "locked": "6.3.1",
+    "scope": "Runtime"
+  },
+  {
+    "name": "@dnd-kit/sortable",
+    "declared": "10.0.0",
+    "locked": "10.0.0",
+    "scope": "Runtime"
+  },
+  {
+    "name": "@dnd-kit/utilities",
+    "declared": "3.2.2",
+    "locked": "3.2.2",
+    "scope": "Runtime"
+  },
+  {
+    "name": "@prisma/client",
+    "declared": "6.19.0",
+    "locked": "6.19.0",
+    "scope": "Runtime"
+  },
+  {
+    "name": "@radix-ui/react-dialog",
+    "declared": "1.1.15",
+    "locked": "1.1.15",
+    "scope": "Runtime"
+  },
+  {
+    "name": "@radix-ui/react-select",
+    "declared": "2.4.1",
+    "locked": "2.4.1",
+    "scope": "Runtime"
+  },
+  {
+    "name": "@tanstack/react-query",
+    "declared": "5.90.7",
+    "locked": "5.90.7",
+    "scope": "Runtime"
+  },
+  {
+    "name": "@upstash/redis",
+    "declared": "^1.41.0",
+    "locked": "1.41.0",
+    "scope": "Runtime"
+  },
+  {
+    "name": "@vercel/analytics",
+    "declared": "^2.0.1",
+    "locked": "2.0.1",
+    "scope": "Runtime"
+  },
+  {
+    "name": "@vercel/speed-insights",
+    "declared": "^2.1.0",
+    "locked": "2.1.0",
+    "scope": "Runtime"
+  },
+  {
+    "name": "bcryptjs",
+    "declared": "3.0.3",
+    "locked": "3.0.3",
+    "scope": "Runtime"
+  },
+  {
+    "name": "clsx",
+    "declared": "2.1.1",
+    "locked": "2.1.1",
+    "scope": "Runtime"
+  },
+  {
+    "name": "dodopayments",
+    "declared": "^2.63.0",
+    "locked": "2.63.0",
+    "scope": "Runtime"
+  },
+  {
+    "name": "lucide-react",
+    "declared": "0.553.0",
+    "locked": "0.553.0",
+    "scope": "Runtime"
+  },
+  {
+    "name": "next",
+    "declared": "15.5.29",
+    "locked": "15.5.29",
+    "scope": "Runtime"
+  },
+  {
+    "name": "next-auth",
+    "declared": "5.0.0-beta.32",
+    "locked": "5.0.0-beta.32",
+    "scope": "Runtime"
+  },
+  {
+    "name": "react",
+    "declared": "19.1.10",
+    "locked": "19.1.10",
+    "scope": "Runtime"
+  },
+  {
+    "name": "react-dom",
+    "declared": "19.1.10",
+    "locked": "19.1.10",
+    "scope": "Runtime"
+  },
+  {
+    "name": "recharts",
+    "declared": "3.4.1",
+    "locked": "3.4.1",
+    "scope": "Runtime"
+  },
+  {
+    "name": "sharp",
+    "declared": "0.35.5",
+    "locked": "0.35.5",
+    "scope": "Runtime"
+  },
+  {
+    "name": "tailwind-merge",
+    "declared": "3.3.1",
+    "locked": "3.3.1",
+    "scope": "Runtime"
+  },
+  {
+    "name": "zod",
+    "declared": "4.6.7",
+    "locked": "4.6.7",
+    "scope": "Runtime"
+  },
+  {
+    "name": "zustand",
+    "declared": "5.0.8",
+    "locked": "5.0.8",
+    "scope": "Runtime"
+  },
+  {
+    "name": "@axe-core/playwright",
+    "declared": "4.11.0",
+    "locked": "4.11.0",
+    "scope": "Development"
+  },
+  {
+    "name": "@playwright/test",
+    "declared": "1.65.1",
+    "locked": "1.65.1",
+    "scope": "Development"
+  },
+  {
+    "name": "@tailwindcss/postcss",
+    "declared": "4.1.17",
+    "locked": "4.1.17",
+    "scope": "Development"
+  },
+  {
+    "name": "@types/node",
+    "declared": "22.19.1",
+    "locked": "22.19.1",
+    "scope": "Development"
+  },
+  {
+    "name": "@types/react",
+    "declared": "19.2.2",
+    "locked": "19.2.2",
+    "scope": "Development"
+  },
+  {
+    "name": "@types/react-dom",
+    "declared": "19.2.2",
+    "locked": "19.2.2",
+    "scope": "Development"
+  },
+  {
+    "name": "eslint",
+    "declared": "9.39.1",
+    "locked": "9.39.1",
+    "scope": "Development"
+  },
+  {
+    "name": "eslint-config-next",
+    "declared": "15.5.29",
+    "locked": "15.5.29",
+    "scope": "Development"
+  },
+  {
+    "name": "husky",
+    "declared": "9.1.7",
+    "locked": "9.1.7",
+    "scope": "Development"
+  },
+  {
+    "name": "prettier",
+    "declared": "3.6.2",
+    "locked": "3.6.2",
+    "scope": "Development"
+  },
+  {
+    "name": "prisma",
+    "declared": "6.19.0",
+    "locked": "6.19.0",
+    "scope": "Development"
+  },
+  {
+    "name": "tailwindcss",
+    "declared": "4.1.17",
+    "locked": "4.1.17",
+    "scope": "Development"
+  },
+  {
+    "name": "tsx",
+    "declared": "4.20.6",
+    "locked": "4.20.6",
+    "scope": "Development"
+  },
+  {
+    "name": "typescript",
+    "declared": "5.9.3",
+    "locked": "5.9.3",
+    "scope": "Development"
+  },
+  {
+    "name": "vitest",
+    "declared": "5.1.0",
+    "locked": "5.1.0",
+    "scope": "Development"
+  }
+]

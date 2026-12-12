@@ -1,4 +1,8 @@
+import { projectHistory } from '@/content/history';
+
 export function sourceHref(path: string, line?: number) {
+  const history = projectHistory.find((entry) => entry.title === path);
+  if (history) return `/handbook/challenges/#${history.id}`;
   return `/source/?file=${encodeURIComponent(path)}${line ? `#L${line}` : ''}`;
 }
 

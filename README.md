@@ -30,7 +30,7 @@ Next.js exports a static site to `out/`. Deploy that directory to Vercel as a st
 
 ## Source snapshot
 
-`public/source-files.json` contains text from the WarRoom checkout analyzed on Dec 12, 2026. `public/repository-inventory.json` lists all tracked paths, including binary asset names and sizes. `.env` and binaries are not copied. Explanations link to the source that supports them; personal context that is absent from the repository appears as a direct question.
+`public/source-files.json` contains text from the WarRoom checkout analyzed on Dec 12, 2026. `public/repository-inventory.json` lists all tracked paths, including binary asset names and sizes. `.env` and binaries are excluded from the text snapshot. The Tech Stack table uses the WarRoom snapshot’s manifest and lockfile. Explanations link to their supporting source, and personal context appears as interview prompts.
 
 To refresh the snapshot from a nearby WarRoom checkout:
 

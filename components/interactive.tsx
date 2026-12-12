@@ -141,37 +141,153 @@ export function QuizMode() {
 export function GlossarySearch() {
   const [query, setQuery] = useState('');
   const entries = glossary.filter(([term, definition, ref]) => `${term} ${definition} ${ref}`.toLowerCase().includes(query.toLowerCase()));
-  return <section className="glossary-panel"><label>Find a term<input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search the glossary" /></label><div className="glossary-grid">{entries.map(([term, definition, ref]) => <article key={term}><h3>{term}</h3><p>{definition}</p><a href={sourceHref(ref.split(' · ')[0])}>Source: {ref} ↗</a></article>)}</div><p className="small-muted" role="status">{entries.length} terms</p></section>;
+  return <section className="glossary-panel"><label>Find a term<input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search the glossary" /></label><div className="glossary-grid">{entries.map(([term, definition, ref]) => <article key={term}><h3>{term}</h3><p>{definition}</p><span className="claim-refs">{ref.split(' · ').map((path) => <a key={path} href={sourceHref(path)}>↗ {path}</a>)}</span></article>)}</div><p className="small-muted" role="status">{entries.length} terms</p></section>;
 }
 
+type SnapshotFile = { path: string; text: string | undefined; bytes: number };
+type SnapshotNote = { path: string; what: string; role: string; symbols: string[]; tests: string[] };
+type SourceTreeNode = { name: string; path: string; file?: SnapshotFile; children: SourceTreeNode[] };
+
 export function SourceBrowser() {
-  const [files, setFiles] = useState<{ path: string; text: string; bytes: number; binary: boolean }[]>([]);
-  const [notes, setNotes] = useState<{ path: string; what: string; role: string; symbols: string[]; tests: string[] }[]>([]);
-  const [selected, setSelected] = useState('');
+  const [snapshot, setSnapshot] = useState<{ files: SnapshotFile[]; notes: SnapshotNote[] } | null>(null);
+  const [loadFailed, setLoadFailed] = useState(false);
+  const [target, setTarget] = useState('');
+  const [line, setLine] = useState('');
   const [filter, setFilter] = useState('');
-  const [loading, setLoading] = useState(true);
-  useEffect(() => { Promise.all([fetch('/source-files.json').then((r) => r.json()), fetch('/repository-inventory.json').then((r) => r.json()), fetch('/repository-notes.json').then((r) => r.json())]).then(([source, inventory, fileNotes]: [{ path: string; text: string }[], { path: string; bytes: number }[], typeof notes]) => { const byPath = new Map(source.map((file) => [file.path, file.text])); const data = inventory.map((file) => ({ ...file, text: byPath.get(file.path) ?? '', binary: !byPath.has(file.path) })); setFiles(data); setNotes(fileNotes); const target = new URLSearchParams(location.search).get('file'); if (target && data.some((file) => file.path === target)) setSelected(target); }).catch(() => {}).finally(() => setLoading(false)); }, []);
-  useEffect(() => { if (!selected) return; const id = decodeURIComponent(location.hash.slice(1)); if (id.startsWith('L')) { const line = Number(id.slice(1)); requestAnimationFrame(() => document.getElementById(`source-line-${line}`)?.scrollIntoView({ block: 'center' })); } }, [selected, files]);
-  const visible = files.filter((file) => file.path.toLowerCase().includes(filter.toLowerCase()));
-  const active = files.find((file) => file.path === selected);
-  const activeNote = notes.find((note) => note.path === selected);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    async function readJson(path: string) {
+      const response = await fetch(path, { signal: controller.signal });
+      if (!response.ok) throw new Error(`Unable to load ${path}`);
+      return response.json();
+    }
+    Promise.all([
+      readJson('/source-files.json'),
+      readJson('/repository-inventory.json'),
+      readJson('/repository-notes.json'),
+    ]).then(([source, inventory, notes]: [
+      { path: string; text: string }[],
+      { path: string; bytes: number }[],
+      SnapshotNote[],
+    ]) => {
+      const textByPath = new Map(source.map((file) => [file.path, file.text]));
+      setSnapshot({ files: inventory.map((file) => ({ ...file, text: textByPath.get(file.path) })), notes });
+    }).catch(() => {
+      if (!controller.signal.aborted) setLoadFailed(true);
+    });
+    return () => controller.abort();
+  }, []);
+
+  useEffect(() => {
+    function syncLine() {
+      setLine(/^#L[1-9]\d*$/.test(location.hash) ? location.hash.slice(1) : '');
+    }
+    function syncTarget() {
+      setTarget(new URLSearchParams(location.search).get('file') ?? '');
+      syncLine();
+    }
+    syncTarget();
+    window.addEventListener('popstate', syncTarget);
+    window.addEventListener('hashchange', syncLine);
+    return () => {
+      window.removeEventListener('popstate', syncTarget);
+      window.removeEventListener('hashchange', syncLine);
+    };
+  }, []);
+
+  const active = snapshot?.files.find((file) => file.path === target);
+  const activeNote = snapshot?.notes.find((note) => note.path === target);
+  const folder = target.replace(/\/+$/, '');
+  const folderPrefix = !active && folder && snapshot?.files.some((file) => file.path.startsWith(`${folder}/`))
+    ? `${folder}/`
+    : '';
+  const query = filter.trim().toLowerCase();
   const tree = useMemo(() => {
-    type Node = { name: string; path?: string; children: Node[] };
-    const roots: Node[] = [];
-    for (const file of visible) {
+    const roots: SourceTreeNode[] = [];
+    for (const file of snapshot?.files ?? []) {
+      if (folderPrefix && !file.path.startsWith(folderPrefix)) continue;
+      if (query && !file.path.toLowerCase().includes(query)) continue;
       const parts = file.path.split('/');
       let siblings = roots;
-      parts.forEach((part, index) => {
-        let node = siblings.find((item) => item.name === part);
-        if (!node) { node = { name: part, children: [] }; siblings.push(node); }
-        if (index === parts.length - 1) node.path = file.path;
+      let path = '';
+      for (const [index, name] of parts.entries()) {
+        path = path ? `${path}/${name}` : name;
+        let node = siblings.find((item) => item.name === name);
+        if (!node) {
+          node = { name, path, children: [], file: index === parts.length - 1 ? file : undefined };
+          siblings.push(node);
+        }
         siblings = node.children;
-      });
+      }
     }
     return roots;
-  }, [visible]);
-  const renderNode = (node: { name: string; path?: string; children: { name: string; path?: string; children: unknown[] }[] }, depth: number): ReactNode => node.path
-    ? <button key={node.path} className={selected === node.path ? 'selected-file' : ''} style={{ paddingLeft: `${8 + depth * 9}px` }} onClick={() => { setSelected(node.path!); history.replaceState(null, '', `/source/?file=${encodeURIComponent(node.path!)}`); }}>{node.name}{files.find((file) => file.path === node.path)?.binary ? ' · binary' : ''}</button>
-    : <details key={`${node.name}-${depth}`} open={depth === 0}><summary>{node.name}/</summary>{node.children.map((child) => renderNode(child as { name: string; path?: string; children: { name: string; path?: string; children: unknown[] }[] }, depth + 1))}</details>;
-  return <section className="source-browser"><div className="source-browser-head"><div><p className="eyebrow">READ ONLY PROJECT SNAPSHOT</p><h2>Browse WarRoom source</h2><p>All tracked paths are listed. Text files are bundled for offline reading; binaries retain their path and size but are not copied into the handbook.</p></div><span>{files.length || '…'} tracked files</span></div><label className="source-filter">Filter files<input value={filter} onChange={(event) => setFilter(event.target.value)} placeholder="workspace.ts, prisma, tests…" /></label><div className="source-layout"><aside className="file-tree" aria-label="Project files">{loading ? <p>Loading source inventory…</p> : tree.map((node) => renderNode(node, 0))}</aside><div className="source-content">{active ? <><section className="file-explanation"><p>{activeNote?.what ?? 'Tracked project file.'}</p>{activeNote?.role ? <p>{activeNote.role}</p> : null}{activeNote?.symbols.length ? <p><strong>Exports:</strong> <code>{activeNote.symbols.join(', ')}</code></p> : null}{activeNote?.tests.length ? <p><strong>Test descriptions:</strong> {activeNote.tests.join(' · ')}</p> : null}</section>{active.binary ? <div className="source-empty"><p><strong>{active.path}</strong></p><p>Binary asset · {active.bytes.toLocaleString()} bytes</p><p>The original asset is listed in the repository tree but not copied into the static study site.</p></div> : <><div className="source-title"><strong>{active.path}</strong><CopyButton text={active.text} /></div><pre>{active.text.split('\n').map((line, index) => <span className="source-line" id={`source-line-${index + 1}`} key={index}><a href={`#L${index + 1}`} aria-label={`Line ${index + 1}`}>{index + 1}</a><code>{line || ' '}</code></span>)}</pre></>}</> : <div className="source-empty"><p>Choose a file in the tree to inspect it.</p>{!loading && <p>{files.length} tracked paths bundled for offline reading.</p>}</div>}</div></div></section>;
+  }, [snapshot, folderPrefix, query]);
+
+  useEffect(() => {
+    if (!active || !line) return;
+    const frame = requestAnimationFrame(() => document.getElementById(line)?.scrollIntoView({ block: 'center' }));
+    return () => cancelAnimationFrame(frame);
+  }, [active, line]);
+
+  function select(path: string) {
+    const url = new URL(location.href);
+    if (path) url.searchParams.set('file', path);
+    else url.searchParams.delete('file');
+    url.hash = '';
+    history.replaceState(history.state, '', url);
+    setTarget(path);
+    setLine('');
+  }
+
+  function renderNode(node: SourceTreeNode, depth: number): ReactNode {
+    if (node.file) return <button key={node.path} className={active?.path === node.path ? 'selected-file' : ''}
+      style={{ paddingLeft: 8 + depth * 9 }} onClick={() => select(node.path)}>
+      {node.name}{node.file.text === undefined ? ' · binary' : ''}
+    </button>;
+    const open = depth === 0 || Boolean(query || folderPrefix) || target.startsWith(`${node.path}/`);
+    return <details key={node.path} open={open}><summary>{node.name}/</summary>
+      {node.children.map((child) => renderNode(child, depth + 1))}
+    </details>;
+  }
+
+  return <section className="source-browser">
+    <div className="source-browser-head"><div><p className="eyebrow">READ ONLY PROJECT SNAPSHOT</p><h2>Browse WarRoom source</h2>
+      <p>Read bundled text files offline and look up the paths and sizes of binary assets.</p></div>
+      {snapshot && <span>{snapshot.files.length} tracked files</span>}
+    </div>
+    <label className="source-filter">Filter files<input value={filter} onChange={(event) => setFilter(event.target.value)} placeholder="workspace.ts, prisma, tests…" /></label>
+    {folderPrefix && <p className="source-folder">Browsing <code>{folderPrefix}</code>{' '}
+      <button className="copy-button" type="button" onClick={() => { setFilter(''); select(''); }}>Browse all files</button>
+    </p>}
+    <div className="source-layout">
+      <aside className="file-tree" aria-label="Project files">
+        {tree.map((node) => renderNode(node, 0))}
+        {snapshot && !tree.length && <p role="status">No matching files.</p>}
+      </aside>
+      <div className="source-content">{active ? <>
+        <section className="file-explanation">
+          <p>{activeNote?.what ?? 'Tracked project file.'}</p>
+          {activeNote?.role && <p>{activeNote.role}</p>}
+          {activeNote?.symbols.length ? <p><strong>Exports:</strong> <code>{activeNote.symbols.join(', ')}</code></p> : null}
+          {activeNote?.tests.length ? <p><strong>Test descriptions:</strong> {activeNote.tests.join(' · ')}</p> : null}
+        </section>
+        {active.text === undefined ? <div className="source-empty"><p><strong>{active.path}</strong></p>
+          <p>Binary asset · {active.bytes.toLocaleString()} bytes</p></div> : <>
+          <div className="source-title"><strong>{active.path}</strong><CopyButton text={active.text}/></div>
+          <pre>{active.text.split('\n').map((text, index) => {
+            const id = `L${index + 1}`;
+            return <span className={`source-line${line === id ? ' selected-line' : ''}`} id={id} key={id}>
+              <a href={`#${id}`} aria-label={`Line ${index + 1}`}>{index + 1}</a><code>{text || ' '}</code>
+            </span>;
+          })}</pre>
+        </>}
+      </> : <div className="source-empty">
+        {loadFailed ? <p role="alert">The source snapshot could not be loaded. Reload the page to try again.</p>
+          : !snapshot ? <p role="status">Loading source inventory…</p>
+            : target && !folderPrefix ? <p>Path <code>{target}</code> was not found. Choose a file from the tree.</p>
+              : <p>{folderPrefix ? 'Choose a file in this directory to view its source.' : 'Choose a file in the tree to inspect it.'}</p>}
+      </div>}</div>
+    </div>
+  </section>;
 }

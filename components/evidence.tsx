@@ -4,8 +4,12 @@ import { languageFor, sourceHref } from '@/lib/source';
 import { CopyButton } from './interactive';
 import type { Claim } from '@/content/handbook';
 
+export function ReferenceLinks({ refs }: { refs: string[] }) {
+  return <span className="claim-refs">{refs.map((ref) => <a key={ref} href={sourceHref(ref)}>↗ {ref}</a>)}</span>;
+}
+
 export function ClaimLine({ claim }: { claim: Claim }) {
-  return <p className="claim"><span>{claim.text}</span>{claim.refs?.length ? <span className="claim-refs">{claim.refs.map((ref) => <a key={ref} href={sourceHref(ref)}>↗ {ref}</a>)}</span> : null}</p>;
+  return <p className="claim"><span>{claim.text}</span>{claim.refs?.length ? <ReferenceLinks refs={claim.refs}/> : null}</p>;
 }
 
 export function ClaimList({ claims }: { claims: Claim[] }) {

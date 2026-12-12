@@ -121,6 +121,22 @@ def describe(path, text, size):
     return {"path": path, "what": what, "role": role, "symbols": symbols, "tests": tests}
 
 by_text = {item["path"]: item["text"] for item in items}
+manifest = json.loads(by_text["package.json"])
+locked_packages = json.loads(by_text["package-lock.json"])["packages"]
+dependencies = [
+    {
+        "name": name,
+        "declared": declared,
+        "locked": locked_packages.get(f"node_modules/{name}", {}).get("version"),
+        "scope": scope,
+    }
+    for key, scope in [("dependencies", "Runtime"), ("devDependencies", "Development")]
+    for name, declared in manifest.get(key, {}).items()
+]
+(ROOT / "content" / "dependencies.json").write_text(
+    json.dumps(dependencies, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+)
+
 notes = [describe(file["path"], by_text.get(file["path"]), file["bytes"]) for file in inventory]
 (ROOT / "public" / "repository-notes.json").write_text(json.dumps(notes, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 print(f"Wrote per-file notes for {len(notes)} tracked paths")

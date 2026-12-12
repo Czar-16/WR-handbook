@@ -167,6 +167,7 @@ h1, h2, h3 { font-family: var(--font-heading); line-height: 1.16; letter-spacing
 .claim-refs a, .decision-refs a { color: var(--muted); font: 10px var(--font-mono); text-decoration: none; }
 .claim-refs a:hover, .decision-refs a:hover { color: var(--accent); }
 .detail-list { display: grid; gap: 10px; padding-left: 19px; color: var(--muted); }
+section[aria-labelledby="project-history"] :is(h2, h3) { scroll-margin-top: 90px; }
 .inline-note, .missing-snippet { margin: 20px 0; padding: 13px 15px; border-left: 3px solid var(--gold); background: var(--gold-soft); color: var(--ink); font-size: 12px; }
 .code-figure { margin: 17px 0 25px; overflow: hidden; border-radius: 10px; background: #050507; border: 1px solid #34343d; }
 .code-figure figcaption { display: flex; align-items: center; gap: 11px; padding: 9px 13px; color: #f4f4f5; border-bottom: 1px solid #34343d; font: 10px var(--font-mono); }
@@ -303,7 +304,8 @@ tbody tr:last-child td { border: 0; }
 .source-title strong { overflow-wrap: anywhere; font: 10px var(--font-mono); }
 .source-content pre { min-width: max-content; margin: 0; padding: 9px 0 20px; color: var(--ink); background: var(--paper); font: 10px/1.65 var(--font-mono); }
 .source-line { display: grid; grid-template-columns: 44px max-content; min-height: 17px; padding-right: 15px; }
-.source-line:target, .source-line:focus { background: var(--gold-soft); }
+.source-line:target, .source-line.selected-line, .source-line:focus-within { background: var(--gold-soft); }
+.source-folder { margin: 0; padding: 8px 14px; }
 .source-line > a { padding-right: 10px; color: var(--muted); text-align: right; text-decoration: none; user-select: none; }
 .source-line code { white-space: pre; }
 .source-empty { display: grid; place-content: center; height: 100%; color: var(--muted); text-align: center; font-size: 12px; }
