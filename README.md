@@ -26,7 +26,13 @@ Open the floating toolbar on the right, enable Draw mode, then use the pen, high
 npm run build
 ```
 
-Next.js exports a static site to `out/`. Deploy that directory to Vercel as a static site or serve it from any static file host. Because all routes are statically generated and the source bundle is local, the exported site can also be served offline after download. No API keys or server environment variables are required.
+Next.js exports a static site to `out/`. You can serve it from any static file host or from a local HTTP server for offline study.
+
+### Cloudflare Workers
+
+The `wr-handbook` Worker serves `out/` directly. In **Workers & Pages → wr-handbook → Settings → Build**, set the build command to `npm run build` and the deploy command to `npx wrangler deploy`. If a previous setup added `npx opennextjs-cloudflare build` to either command, replace it with the corresponding command above. [Cloudflare Static Assets](https://developers.cloudflare.com/workers/static-assets/) · [Workers Builds configuration](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/)
+
+After a local build, use `npx wrangler dev` to preview the exported site or `npx wrangler deploy --dry-run` to verify the deployment configuration.
 
 ## Source snapshot
 
